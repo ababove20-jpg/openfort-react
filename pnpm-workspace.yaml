@@ -198,3 +198,4 @@ auditConfig:
     # `@tanstack/react-router > @tanstack/router-core` in the playground, which
     # deserializes only its own router state.
     - GHSA-mv8w-475r-vwqw
+trustLockfile: true
